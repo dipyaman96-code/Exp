@@ -1,0 +1,14 @@
+{
+  "products": [
+    "Basic Cactus White T-shirt",
+    "Blue T-Shirt"
+  ],
+  "noFreeShipping": [
+    "Skater Black Sweatshirt",
+    "Turtles Ninja T-shirt",
+    "White T-shirt Gucci"
+  ],
+  "noSplittedPrice": [
+    "Slim black T-shirt"
+  ]
+}
